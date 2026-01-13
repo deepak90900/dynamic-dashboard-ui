@@ -2,14 +2,13 @@
 
 This project demonstrates a config-driven dashboard panel built using **React, TypeScript, and Vite**.
 
-The UI dynamically renders different components (Metric, Chart, List, Progress) based on the `type` field in the backend response. This pattern is commonly used in data-heavy and AI-driven enterprise dashboards.
+The UI dynamically renders different components (Metric, Chart, List, Progress) based on the `type` field in the backend response.
 
 ## Key Highlights
 
 - React + TypeScript with strict typing
 - Config-driven / dynamic UI rendering
 - Reusable card-based components
-- Clean, enterprise-style UI
 - Loading state for async data handling
 
 ## Tech Stack
